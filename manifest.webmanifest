@@ -1,0 +1,17 @@
+{
+  "name": "ポケモン全国図鑑 ドリームボールコレクション",
+  "short_name": "全国図鑑",
+  "description": "ドリームボール入りポケモンの収集管理（非公式・個人用）",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8ff",
+  "theme_color": "#7a4fd8",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/dreamball.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}

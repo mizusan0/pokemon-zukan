@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ポケモン全国図鑑 ドリームボールコレクション</title>
+<meta name="description" content="ドリームボール入りポケモンを全国図鑑順に管理する非公式の個人用アプリ">
+<meta name="theme-color" content="#7a4fd8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/dreamball.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="全国図鑑">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <aside id="side" aria-label="メインメニュー"></aside>
+  <div id="main">
+    <header id="top"><img src="icons/dreamball.svg" alt="" width="30" height="30"><div class="ttl"><b>ポケモン全国図鑑</b><small>ドリームボールコレクション</small></div><button id="undoBtn" class="ghost" hidden aria-label="直前の操作を元に戻す">↶ 元に戻す</button></header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <nav id="bottom" aria-label="メインメニュー"></nav>
+</div>
+<div id="sheetHost"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
